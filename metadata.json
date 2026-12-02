@@ -1,0 +1,8 @@
+{
+  "name": "DT School — Sistem Asesmen & Ujian Berbasis Komputer",
+  "description": "Platform Computer Based Test (CBT) modern untuk Sekolah dan Madrasah dengan dukungan Local-First IndexedDB, Auto Sync, KaTeX, 5 tipe soal, anti-kecurangan, penilaian otomatis, serta impor/ekspor Excel, Word, dan PDF.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
